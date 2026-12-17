@@ -1,6 +1,11 @@
 from dataclasses import dataclass
+
+from exceptions import (
+  BudgetSystemErrors,
+  DuplicatedExpensesException,
+  ExpenseNotFoundException,
+  )
 from helper_methods import positive_exepneses_checker
-from exceptions import *
 
 
 @dataclass
